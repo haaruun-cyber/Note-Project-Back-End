@@ -1,6 +1,6 @@
 const {getNotes, getNotesById, createNote, UpdateNote, DeleteNote} = require('../Controllers/NoteCtrls');
 const express = require('express');
-const router = express();
+const router = express.Router();
 
 router.get('/',getNotes)
 router.get('/:id',getNotesById)
